@@ -13,7 +13,7 @@ The proposed [http://www.geosci-model-dev.net/9/4521/2016/gmd-9-4521-2016.pdf ex
 
 ## ISMIP6 Standalone Ice Sheet Experiments
 
-'''[[ISMIP6 Standalone Ice Sheet Experiments]]''' > These [http://www.climate-cryosphere.org/wiki/index.php?title=ISMIP6_Standalone_Ice_Sheet_Experiments pages] describe the experimental setup for the standalone ice sheet model simulations.  ISMIP6 standalone ice sheet modeling focusses on gaining insight into the uncertainty in ice sheet evolution resulting from the choice of initialization methods (the initMIP efforts for the Greenland and Antarctic ice sheets),  understanding the response of the Antarctic ice sheet to a total loss of the ice shelves (ABUMIP), as well as projections of ice sheet evolution for the 21st century.  
+[[ISMIP6 Standalone Ice Sheet Experiments]] > These [http://www.climate-cryosphere.org/wiki/index.php?title=ISMIP6_Standalone_Ice_Sheet_Experiments pages] describe the experimental setup for the standalone ice sheet model simulations.  ISMIP6 standalone ice sheet modeling focusses on gaining insight into the uncertainty in ice sheet evolution resulting from the choice of initialization methods (the initMIP efforts for the Greenland and Antarctic ice sheets),  understanding the response of the Antarctic ice sheet to a total loss of the ice shelves (ABUMIP), as well as projections of ice sheet evolution for the 21st century.  
 
 ### Greenland
 [[initMIP-Greenland]] focuses on detailed description of the ISMIP6 Standalone Ice Sheet experiments for the initialization for Greenland.
@@ -32,17 +32,17 @@ The proposed [http://www.geosci-model-dev.net/9/4521/2016/gmd-9-4521-2016.pdf ex
 ## ISMIP6 Coupled Ice Sheet Climate Experiments
 
 
-'''[[ISMIP6 Coupled Ice Sheet Climate Experiments]]''' > This page describes the experimental setup for the coupled ice sheet-climate model simulations.
+[[ISMIP6 Coupled Ice Sheet Climate Experiments]] > This page describes the experimental setup for the coupled ice sheet-climate model simulations.
 
 ## ISMIP6 Meetings
 
-'''[[ISMIP6 Meetings]]''' > Use this page to find out when and where our next meeting will be!
+[[ISMIP6 Meetings]] > Use this page to find out when and where our next meeting will be!
 
 # ISMIP6 resources
 
 ## Datasets
 
-The '''[[Datasets]]''' for whole ice sheet models can be accessed [http://www.climate-cryosphere.org/wiki/index.php?title=Datasets here].
+The [[Datasets]] for whole ice sheet models can be accessed [http://www.climate-cryosphere.org/wiki/index.php?title=Datasets here].
 
 ## ISMIP6 logos
 
